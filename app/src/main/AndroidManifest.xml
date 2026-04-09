@@ -1,0 +1,25 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="true"
+        android:label="JelajahMakanan"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.JelajahMakanan"
+        android:icon="@drawable/logo_jelajahmakanan"
+        android:roundIcon="@drawable/logo_jelajahmakanan">
+        <activity
+            android:name="com.app.jelajahmakanan.v1.SplashScreen"
+            android:exported="true"
+            android:theme="@style/Theme.JelajahMakanan.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity android:name=".MenuListActivity" android:exported="false" />
+        <activity android:name=".FoodDetailActivity" android:exported="false" />
+    </application>
+</manifest>

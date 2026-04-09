@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.JelajahMakanan" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorSecondary">@color/brand_secondary</item>
+        <item name="android:statusBarColor">@color/brand_primary</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/background</item>
+
+    </style>
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.JelajahMakanan.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/splash_bg</item>
+    </style>
+
+</resources>

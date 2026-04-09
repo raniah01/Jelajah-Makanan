@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand utama -->
+    <color name="brand_primary">#6D3F1F</color>   <!-- Coklat kopi -->
+    <color name="brand_secondary">#D88A2A</color> <!-- Orange makanan -->
+    <color name="brand_accent">#F4C27A</color>    <!-- Gold accent -->
+
+    <!-- Background -->
+    <color name="background">#F8F5F1</color>      <!-- Cream -->
+    <color name="surface">#FFFFFF</color>
+    <color name="splash_bg">#FFFAF6</color>
+
+
+    <!-- Text -->
+    <color name="text_primary">#3B2314</color>    <!-- Coklat tua -->
+    <color name="text_secondary">#7A5C48</color>  <!-- Coklat soft -->
+    <color name="text">#3B2314</color>
+    <color name="text_normal">#0F172A</color>  <!-- Judul -->
+    <color name="text_muted">#64748B</color>
+    <color name="surface_soft">#F5F7FA</color>
+
+
+
+    <!-- Promo card -->
+    <color name="promo_bg">#8B4513</color>        <!-- Coklat kuat -->
+    <color name="promo_button">#F2A93B</color>    <!-- Orange highlight -->
+
+</resources>
